@@ -7,13 +7,13 @@ namespace DrivingSchoolSystem_Instructor.Migrations
     using System.Resources;
     
     [GeneratedCode("EntityFramework.Migrations", "6.5.2")]
-    public sealed partial class InitialCreate : IMigrationMetadata
+    public sealed partial class mandisa : IMigrationMetadata
     {
-        private readonly ResourceManager Resources = new ResourceManager(typeof(InitialCreate));
+        private readonly ResourceManager Resources = new ResourceManager(typeof(mandisa));
         
         string IMigrationMetadata.Id
         {
-            get { return "202608131537597_InitialCreate"; }
+            get { return "202608131904541_mandisa"; }
         }
         
         string IMigrationMetadata.Source
