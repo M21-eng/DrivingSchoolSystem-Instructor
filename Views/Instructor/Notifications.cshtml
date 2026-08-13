@@ -1,0 +1,23 @@
+﻿@model IEnumerable<DrivingSchoolSystem_Instructor.Models.Notification>
+
+@{
+    ViewBag.Title = "Notifications";
+}
+
+<div class="container mt-4">
+    <h2>Notifications</h2>
+    <p class="text-muted">Booking confirmations, cancellations and reminders.</p>
+
+    <button class="btn btn-outline-custom btn-sm mb-4">Mark all read</button>
+
+    @foreach (var item in Model)
+    {
+        <div class="dashboard-card mb-3">
+            <div class="d-flex justify-content-between">
+                <h4>@item.Title</h4>
+                <span class="small text-muted">@item.CreatedAt.ToString("ddd, dd MMM") at @item.CreatedAt.ToString("HH:mm")</span>
+            </div>
+            <p class="text-muted mb-0">@item.Message</p>
+        </div>
+    }
+</div>

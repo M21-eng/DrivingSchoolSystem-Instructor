@@ -1,0 +1,52 @@
+﻿@model DrivingSchoolSystem_Instructor.ViewModels.InstructorDashboardViewModel
+
+@{
+    ViewBag.Title = "Instructor Dashboard";
+}
+
+<div class="container mt-4">
+    <h2>Instructor dashboard</h2>
+    <p class="text-muted">Your schedule and assigned students.</p>
+
+    <a href="@Url.Action("Schedule", "Instructor")" class="btn btn-danger-custom mb-4">Open schedule</a>
+
+    <div class="row">
+        <div class="col-12">
+            <div class="dashboard-card d-flex justify-content-between align-items-center">
+                <div>
+                    <div class="card-title">LESSONS TODAY</div>
+                    <div class="card-value">@Model.LessonsToday</div>
+                </div>
+                <i class="bi bi-calendar-event text-danger fs-3"></i>
+            </div>
+        </div>
+        <div class="col-12">
+            <div class="dashboard-card d-flex justify-content-between align-items-center">
+                <div>
+                    <div class="card-title">UPCOMING</div>
+                    <div class="card-value">@Model.UpcomingLessons</div>
+                </div>
+                <i class="bi bi-car-front text-danger fs-3"></i>
+            </div>
+        </div>
+        <div class="col-12">
+            <div class="dashboard-card d-flex justify-content-between align-items-center">
+                <div>
+                    <div class="card-title">COMPLETED</div>
+                    <div class="card-value">@Model.CompletedLessons</div>
+                </div>
+                <i class="bi bi-check-circle text-danger fs-3"></i>
+            </div>
+        </div>
+        <div class="col-12">
+            <div class="dashboard-card d-flex justify-content-between align-items-center">
+                <div>
+                    <div class="card-title">STUDENTS</div>
+                    <div class="card-value">@Model.TotalStudents</div>
+                </div>
+                <i class="bi bi-people text-danger fs-3"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
